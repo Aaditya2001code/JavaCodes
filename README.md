@@ -1,2 +1,2 @@
-# JavaCodes
+# PracticeCodes
 JavaCodes
